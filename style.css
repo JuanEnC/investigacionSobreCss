@@ -1,0 +1,30 @@
+.azul {
+  color: blue;
+}
+
+.grande {
+  font-size: 2em;
+}
+
+header {
+  border: 4px solid crimson;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+article {
+  border: 0.2cm solid blue;
+  padding: 15px;
+  margin: 15px 0;
+}
+
+.contenedor-teoria {
+  border: 3pt dotted gray;
+  padding: 20px;
+  margin-top: 20px;
+  background-color: #f9f9f9;
+}
+.btn1:hover {
+  transition: 2s;
+  background-color: rgb(123, 123, 248);
+}

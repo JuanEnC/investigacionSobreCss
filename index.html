@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ejemplo Lorem Ipsum y Span Azul</title>
+    <link rel="stylesheet" href="normalize.css" />
+    <script src="modernizr-custom.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <h2 title="main cabecera otro">Titulo secundario en cabecera</h2>
+      </div>
+    </header>
+
+    <div>
+      <h2 lang="es-MX" class="grande">Titulo Secundario 2 (Clase Grande)</h2>
+      <h2 title="otro">Titulo Secundario</h2>
+      <h2 lang="es-ES">Titulo Terciario</h2>
+
+      <p>Texto de prueba</p>
+      <p>Texto de prueba</p>
+      <p id="azul">Texto de prueba (ID azul)</p>
+      <p>Texto de prueba</p>
+
+      <p class="prueba grande">Texto con clase grande</p>
+      <p class="prueba">Texto con clase</p>
+    </div>
+
+    <div>
+      <article>
+        <p class="prueba grande">Texto con clase grande</p>
+        <p class="rojo naranja" id="grisaceo">Texto con clase</p>
+        <p class="prueba">Texto con clase</p>
+      </article>
+    </div>
+
+    <div class="contenedor-teoria">
+      <button class="btn1">Boton hover</button>
+      <p>
+        1. La diferencia clave: ¿Contra qué se mide? % (Porcentaje): Es un
+        camaleón. Para anchos/tamaño de fuente: Se mide contra el Padre. Para
+        transforms: Se mide contra el Propio Elemento. rem (Root EM): Se mide
+        siempre contra la etiqueta < html >. Es una medida global y estable. em:
+        Se mide contra el contexto inmediato. Si es font-size: Se mide contra el
+        Padre. Si es margen/padding: Se mide contra el Propio Elemento. ex: Se
+        mide contra la tipografía actual (la altura de la letra "x"). Si cambias
+        la fuente, cambia la medida. 2. El peligro y la utilidad (em vs rem) El
+        peligro de em: El "Efecto Bola de Nieve". Si anidas elementos con em, el
+        tamaño se multiplica y se descontrola (1.2 x 1.2 x 1.2...). La seguridad
+        de rem: No importa cuánto anides, 1rem siempre vale lo mismo.
+      </p>
+    </div>
+
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+      <span class="azul">Sed do eiusmod tempor incididunt ut labore</span>
+      et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+      ullamco laboris nisi ut aliquip ex ea commodo consequat.
+    </p>
+
+    <p>
+      El Modelo de Caja (Box Model) es el concepto fundamental de CSS. Dicta que
+      cada elemento en una página web es interpretado por el navegador como una
+      caja rectangular, incluso si parece un círculo (gracias a border-radius) o
+      solo es texto. Entender esto es vital para saber cuánto espacio real ocupa
+      un elemento y por qué a veces tu diseño "se rompe" o no cabe donde
+      debería.
+    </p>
+
+    <div class="explicacion-selectores">
+      <h3>Guía de Selectores y Combinadores</h3>
+      <ul>
+        <li>
+          a) <code>p + p</code> (Hermano Adyacente): Selecciona cualquier
+          párrafo (<code>&lt;p&gt;</code>) que aparezca inmediatamente después
+          de otro párrafo. Básicamente, afecta a todos los párrafos de una
+          secuencia excepto al primero.
+        </li>
+
+        <li>
+          b) <code>div + p</code> (Hermano Adyacente): Selecciona el párrafo que
+          está colocado inmediatamente después del cierre de un
+          <code>&lt;div&gt;</code>. Deben compartir el mismo padre.
+        </li>
+
+        <li>
+          c) <code>div > p</code> (Hijo Directo): Selecciona solo los párrafos
+          que son hijos directos de un div. No seleccionará nietos (por ejemplo,
+          un párrafo dentro de un <code>&lt;article&gt;</code> que a su vez está
+          dentro del div).
+        </li>
+
+        <li>
+          d) <code>p#azul</code> (ID Específico): Selecciona el único párrafo
+          específico que tenga el atributo <code>id="azul"</code>. Tiene una
+          especificidad (peso) muy alta.
+        </li>
+
+        <li>
+          e) <code>p ~ p</code> (Hermano General): Selecciona todos los párrafos
+          que estén después de otro párrafo dentro del mismo padre, sin importar
+          si están pegados o si hay otros elementos en medio.
+        </li>
+
+        <li>
+          f) <code>h2[title ~= "otro"]</code> (Atributo de Palabra Completa):
+          Selecciona los h2 cuyo atributo title contenga la palabra "otro"
+          separada por espacios. Ejemplo válido:
+          <code>title="main otro cabecera"</code>. Ejemplo inválido:
+          <code>title="otrocitas"</code>.
+        </li>
+
+        <li>
+          g) <code>h2[lang |= "es"]</code> (Atributo de Prefijo): Selecciona los
+          h2 cuyo atributo lang sea
+        </li>
+      </ul>
+    </div>
+    <p>Hola</p>
+  </body>
+</html>
